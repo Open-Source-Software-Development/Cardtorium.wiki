@@ -20,7 +20,7 @@ When writing logic for a new attribute, or for an attribute that hasn't implemen
 ```
 extends TroopAttribute
 ```
-From there, you should override one of the methods in the `TroopAttribute` class. Which method you override depends on the behavior of the attribute. To understand how the different methods are used, see the documentation comments in [Classes/troop_attribute.gd](https://github.com/Open-Source-Software-Development/Cardtorium/blob/main/Classes/troop_attribute.gd). You can also see where the methods are run by looking at the source code for the Troop object (found at [Classes/troop.gd](https://github.com/Open-Source-Software-Development/Cardtorium/blob/main/Classes/troop.gd)) and looking for parts of the code which take the form
+From there, you should override one of the methods in the `TroopAttribute` class. Which method you override depends on the behavior of the attribute. To understand how the different methods are used, see the documentation comments in [Classes/troop_attribute.gd](https://github.com/Open-Source-Software-Development/Cardtorium/blob/main/Classes/troop_attribute.gd), and look at the source code for attributes which are similar to your idea. You can also see where the methods are run by looking at the source code for the Troop object (found at [Classes/troop.gd](https://github.com/Open-Source-Software-Development/Cardtorium/blob/main/Classes/troop.gd)) and looking for parts of the code which take the form
 ```
 for attribute in attributes:
     var output = attribute.method()
