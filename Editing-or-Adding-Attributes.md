@@ -10,6 +10,12 @@ The `Attribute` class (code located at [Classes/attribute.gd](https://github.com
 
 TODO: Explain how to create new .tres files when adding attributes
 
+## Important Note: Saving the Game
+
+When creating logic for an attribute, whether that be a `TroopAttribute`, `BuildingAttribute`, or `SpellAttribute`, any class-level variables used
+in the script *must* have the `@export` annotation. When the game is saved, any variables which do not contain the `@export` annotation are ignored.
+In order for your attribute to work properly if the game is saved and then loaded, make sure to add the annotation.
+
 ## The TroopAttribute class
 
 The logic for troop attributes is determined by the `TroopAttribute` class, located at [Classes/troop_attribute.gd](https://github.com/Open-Source-Software-Development/Cardtorium/blob/main/Classes/troop_attribute.gd). This class contains empty methods, which instances of the class can override to change a Troop's behavior. For example, by changing the `calc_move_cost` function, an attribute can change the movement penalties that a troop receives from moving over certain terrain.
